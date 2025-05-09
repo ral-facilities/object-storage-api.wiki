@@ -1,0 +1,1 @@
+See https://github.com/ral-facilities/ldap-jwt-auth/wiki/Release-Process, the same release process applies.
